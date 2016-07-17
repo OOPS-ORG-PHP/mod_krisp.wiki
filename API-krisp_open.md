@@ -1,16 +1,16 @@
 ## SYNOPSIS
 
 ```php
-(object) new KRISP ([database, [error]])
-(resource) krisp_open ([database, [error]])
+(object) new KRISP ([(string) $database, [(string) &$error]])
+(resource) krisp_open ([(string) $database[, (string) &$error]])
 ```
 
-***database*** (optional)
+***$database*** (optional)
 > Specifies krisp database file path. If you give empty value or undef, libkrisp is executes by default value that set libkrisp compile times.
 >
 > The value of this argument is affected by PHP ***[open_basedir](http://php.net/manual/en/ini.core.php#ini.open-basedir)*** option.
 
-***error*** (optional)
+***$error*** (optional)
 >Set this variable, if occurs error on open method, allocates error messages on this variable.
 
 
@@ -35,15 +35,19 @@ var_dump (get_resource_type (krisp_open ()));
 
 ### Object oriented style
 ```php
+<?php
 $kr = new KRISP;
+?>
 ```
 
 ### Procedural style
 ```php
+<?php
 if ( ($kr = krisp_open (null, $error)) === false ) {
     echo "ERROR: {$error}\n";
     exit (1);
 }
+?>
 ```
 
 ## See Also
