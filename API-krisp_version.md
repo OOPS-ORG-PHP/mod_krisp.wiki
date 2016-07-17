@@ -14,3 +14,7 @@
 echo krisp_version () . "\n";
 echo krisp_uversion () . "\n";
 ```
+
+## See Also
+
+[[krisp_buildver|API-krisp_buildver]]
