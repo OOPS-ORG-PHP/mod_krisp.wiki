@@ -43,4 +43,4 @@ krisp_set_mtime_interval ($kr, 3600);
 
 ## See Also
 
-[[KRISP::__construct|API-krisp_open]], [[KRISP::close|API-krisp_close]], [[KRISP::search|API-krisp_search]], [[KRISP::search_ex|API-krisp_search_ex]], [[KRISP::debug|API-krisp_set_debug]]
+[[KRISP::__construct|API-krisp_open]], [[KRISP::close|API-krisp_close]], [[KRISP::search|API-krisp_search]], [[KRISP::searchEx|API-krisp_search_ex]], [[KRISP::debug|API-krisp_set_debug]]
