@@ -25,7 +25,7 @@ This api always return true.
 ```php
 <?php
 $kr = new KRISP;
-$kr->debug (); // debug on
+$kr->debug (true); // debug on
 ?>
 ```
 
@@ -36,7 +36,7 @@ if ( ($kr = krisp_open (null, $error)) === false ) {
     echo "ERROR: {$error}\n";
     exit (1);
 }
-krisp_set_debug ($kr); // debug on
+krisp_set_debug ($kr, true); // debug on
 ?>
 ```
 
