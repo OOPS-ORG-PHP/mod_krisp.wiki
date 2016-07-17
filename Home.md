@@ -20,8 +20,6 @@ mod_krisp PHP extension APIs
 
 ## Calculation APIs
 
-* [[krisp_ip2long|API-krisp_ip2long]]
-* [[krisp_long2ip|API-krisp_long2ip]]
 * [[krisp_netmask|API-krisp_netmask]]
 * [[krisp_network|API-krisp_network]]
 * [[krisp_broadcast|API-krisp_broadcast]]
