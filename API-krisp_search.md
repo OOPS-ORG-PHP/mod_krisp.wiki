@@ -12,7 +12,7 @@
 > Searching host or IP address
 
 ## DESCRIPTION
-Returns network information about given host that includes network information, country information and ISP information.
+Returns network information that includes network information, country information and ISP information about given host .
 
 Basically, this method search at krisp table. If you want to search at other table, you can use [[KRISP::searchEx|API-krisp_search_ex]] method.
 
