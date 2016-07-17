@@ -45,3 +45,5 @@ print_r (krisp_netmask ($start, $end));
 ```
 
 ## See Also
+[[krisp_network|API-krisp_network]], [[krisp_broadcast|API-krisp_broadcast]], [[krisp_mask2prefix|API-krisp_mask2prefix]],
+[[krisp_prefix2mask|API-krisp_prefix2mask]]
