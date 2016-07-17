@@ -1,8 +1,8 @@
 ## SYNOPSIS
 
 ```php
-(krisp_object) new KRISP ([database, [error]])
-(krisp_resource) krisp_open ([database, [error]])
+(object) new KRISP ([database, [error]])
+(resource) krisp_open ([database, [error]])
 ```
 
 ***database*** (optional)
@@ -16,6 +16,20 @@
 
 ## DESCRIPTION
 Open the krisp database.
+
+
+## RETURN VALUE
+
+The return type of KRISP::__consruct is object that called ***KRISP object***, and the return type of ***krisp_open*** is resource that called ***krisp link***.
+
+```php
+<?php
+# print object(KRISP)#1 (0) {}
+var_dump (new KRISP);
+# print string(10) "krisp link"
+var_dump (get_resource_type (krisp_open ()));
+?>
+```
 
 ## EXAMPLE
 
@@ -34,4 +48,4 @@ if ( ($kr = krisp_open (null, $error)) === false ) {
 
 ## See Also
 
-[[KRISP::close|API-krisp_close]]
+[[KRISP::close|API-krisp_close]], [[KRISP::search_ex|API-krisp_search]], [[KRISP::debug|API-krisp_set_debug]], [[KRISP::mtimeInterval|API-krisp_set_mtime_interval]]
