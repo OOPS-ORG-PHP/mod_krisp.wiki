@@ -15,7 +15,7 @@ mod_krisp PHP extension APIs
 * [[KRISP::debug / krisp_set_debug|API-krisp_set_debug]]
 * [[KRISP::mtimeInterval / krisp_set_mtime_interval|API-krisp_set_mtime_interval]]
 * [[KRISP::search / krisp_search|API-krisp_search]]
-* [[KRISP::search_ex / krisp_search_ex|API-krisp_search_ex]]
+* [[KRISP::searchEx / krisp_search_ex|API-krisp_search_ex]]
 * [[KRISP::close / krisp_close|API-krisp_close]]
 
 ## Calculation APIs
