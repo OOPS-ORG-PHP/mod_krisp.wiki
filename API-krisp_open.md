@@ -52,4 +52,4 @@ if ( ($kr = krisp_open (null, $error)) === false ) {
 
 ## See Also
 
-[[KRISP::close|API-krisp_close]], [[KRISP::search_ex|API-krisp_search]], [[KRISP::debug|API-krisp_set_debug]], [[KRISP::mtimeInterval|API-krisp_set_mtime_interval]]
+[[KRISP::close|API-krisp_close]], [[KRISP::search|API-krisp_search]], [[KRISP::searchEx|API-krisp_search_ex]], [[KRISP::debug|API-krisp_set_debug]], [[KRISP::mtimeInterval|API-krisp_set_mtime_interval]]
