@@ -14,7 +14,7 @@
 ## DESCRIPTION
 Returns network information about given host that includes network information, country information and ISP information.
 
-Basically, this method search at krisp table. If you want to search at other table, you can use [[KRISP::search_ex|API-krisp_search_ex]] method.
+Basically, this method search at krisp table. If you want to search at other table, you can use [[KRISP::searchEx|API-krisp_search_ex]] method.
 
 
 ## RETURN VALUE
