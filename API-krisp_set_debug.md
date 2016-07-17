@@ -12,7 +12,7 @@
 > If set true, print [libkrisp](https://github.com/Joungkyun/libkrisp) debug message and set false, don't print debug message. If switch not set, default value is true.
 
 ## DESCRIPTION
-Print libkrisp debug messages to standard out.
+Print [libkrisp](https://github.com/Joungkyun/libkrisp) debug messages to standard out.
 
 
 ## RETURN VALUE
