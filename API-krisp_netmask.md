@@ -34,13 +34,13 @@ stdClass Object
 $start = '192.168.10.51';
 $end   = '192.168.10.121';
 
-print_r (krisp_netmask ($start, $end));
 # resutls:
-# stdClass Object
-# (
-#     [mask] => 255.255.255.128
-#     [prefix] => 25
-# )
+#     stdClass Object
+#     (
+#         [mask] => 255.255.255.128
+#         [prefix] => 25
+#     )
+print_r (krisp_netmask ($start, $end));
 ?>
 ```
 
