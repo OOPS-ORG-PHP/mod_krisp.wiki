@@ -1,8 +1,8 @@
 ## SYNOPSIS
 
 ```php
-(object) KRISP::search ((string) $host)
-(object) krisp_search ((krisp) $link, (string) $host)
+(stdClass object) KRISP::search ((string) $host)
+(stdClass object) krisp_search ((krisp) $link, (string) $host)
 ```
 
 ***$link***
@@ -19,7 +19,7 @@ Basically, this method search at krisp table. If you want to search at other tab
 
 ## RETURN VALUE
 
-return stdClass object that include follow members:
+return ***stdClass object*** that include follow members:
 
 ```php
 stdClass Object
