@@ -1,8 +1,8 @@
 ## SYNOPSIS
 
 ```php
-(object) new KRISP ([(string) $database, [(string) &$error]])
-(resource) krisp_open ([(string) $database[, (string) &$error]])
+(object) new KRISP ([(string) $database [, (string) &$error]])
+(resource) krisp_open ([(string) $database [, (string) &$error]])
 ```
 
 ***$database*** (optional)
