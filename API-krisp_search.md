@@ -1,8 +1,8 @@
 ## SYNOPSIS
 
 ```php
-(bool) KRISP::search ((string) $host)
-(bool) krisp_search ((krisp) $link, (string) $host)
+(object) KRISP::search ((string) $host)
+(object) krisp_search ((krisp) $link, (string) $host)
 ```
 
 ***$link***
@@ -12,14 +12,31 @@
 > Searching host or IP address
 
 ## DESCRIPTION
-Returns network information about given host that includes network information, nation information and isp information.
+Returns network information about given host that includes network information, country information and ISP information.
 
 Basically, this method search at krisp table. If you want to search at other table, you can use [[KRISP::search_ex|API-krisp_search_ex]] method.
 
 
 ## RETURN VALUE
 
-This api always return true.
+return stdClass object that include follow members:
+
+```php
+stdClass Object
+(
+    [host] => naver.com
+    [ip] => 125.209.222.142
+    [start] => 125.209.192.0
+    [end] => 125.209.255.255
+    [netmask] => 255.255.192.0
+    [network] => 125.209.192.0
+    [broadcast] => 125.209.255.255
+    [icode] => NHN-NET
+    [iname] => 네이버비즈니스플랫폼 주식회사
+    [ccode] => KR
+    [cname] => Korea, Republic of
+)
+```
 
 ## EXAMPLE
 
@@ -27,7 +44,9 @@ This api always return true.
 ```php
 <?php
 $kr = new KRISP;
-$kr->debug (true); // debug on
+$r = $kr->search ('naver.com');
+print_r ($r);
+$kr->close ();
 ?>
 ```
 
@@ -38,7 +57,9 @@ if ( ($kr = krisp_open (null, $error)) === false ) {
     echo "ERROR: {$error}\n";
     exit (1);
 }
-krisp_set_debug ($kr, true); // debug on
+$r = krisp_search ($rk, 'naver.com');
+print_r ($r);
+krisp_close ($kr);
 ?>
 ```
 
